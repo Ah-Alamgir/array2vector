@@ -1,0 +1,6 @@
+{
+  "name": "array2vector",
+  "description": "An interactive array to vector visualization tool. Real-time neon 2D coordinate vector graphics generator and polygon area visualizer from raw array scripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
